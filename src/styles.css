@@ -1,0 +1,122 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #20342d;
+  background: #f7f4ec;
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+  width: min(56rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem) 0 2rem;
+}
+
+header { margin-bottom: 2rem; }
+
+h1, h2, p { margin: 0; }
+
+.eyebrow {
+  margin-bottom: .35rem;
+  color: #315b4a;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+h1 {
+  margin-bottom: .45rem;
+  font-family: Georgia, serif;
+  font-size: clamp(2.25rem, 7vw, 4.5rem);
+  line-height: 1.1;
+}
+
+h2 { font-size: 1.2rem; }
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.panel {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #d8dfd2;
+  border-radius: 1rem;
+  background: #fffdf7;
+}
+
+.board {
+  width: 100%;
+  max-width: 19rem;
+  margin: .75rem 0 .9rem;
+  table-layout: fixed;
+  border-spacing: .35rem;
+  margin-inline: -.35rem 0;
+}
+
+.board td {
+  height: clamp(2.75rem, 12vw, 4.2rem);
+  border: 1px solid #cad9cc;
+  border-radius: .55rem;
+  background: #e8f0e6;
+  font-size: clamp(1.3rem, 5vw, 2rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+.dictionary, .scoring, .result-status {
+  color: #41564e;
+}
+
+.dictionary strong { margin-right: .4rem; }
+
+button {
+  min-height: 2.75rem;
+  margin-top: .9rem;
+  padding: .5rem 1.65rem;
+  border: 0;
+  border-radius: .55rem;
+  background: #235242;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { background: #163d30; }
+
+button:focus-visible {
+  outline: 3px solid #235242;
+  outline-offset: 3px;
+}
+
+.result-status { margin-top: .45rem; }
+
+.word-list {
+  margin: .85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.word-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .65rem .75rem;
+  border-bottom: 1px solid #d8dfd2;
+}
+
+.word-list li:first-child { border-top: 1px solid #d8dfd2; }
+
+.scoring {
+  margin-top: .85rem;
+  font-size: .9rem;
+}
+
+@media (max-width: 40rem) {
+  .workspace { grid-template-columns: 1fr; }
+}
